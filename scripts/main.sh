@@ -1,6 +1,6 @@
 #! /bin/bash
 
-chmod +x scripts/queries.sh scripts/insert_data.sh
+chmod +x queries.sh insert_data.sh
 
 PSQL="psql --username=postgres --dbname=postgres -t --no-align -c"
 
@@ -20,12 +20,12 @@ sleep 2
 # insertion des donnees
 echo -e "\nDebut de l'insertion des donnees"
 sleep 5
-./scripts/insert_data.sh
+./insert_data.sh
 echo -e "\ninsertion des donnees terminee"
 sleep 2
 
 # lancement requetes
 echo -e "lancement des requetes"
 sleep 5 
-./scripts/queries.sh
+./queries.sh
 

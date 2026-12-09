@@ -812,3 +812,106 @@ cd /workspace/project
 cd /workspace/project
 cd /workspace/project
 cd /workspace/project
+cd /workspace/project
+cd /workspace/project
+cd /workspace/project
+cd /workspace/project
+cd /workspace/project
+cd /workspace/project
+cd /workspace/project
+cd /workspace/project
+cd /workspace/project
+cd /workspace/project
+cd /workspace/project
+cd /workspace/project
+cd /workspace/project
+pg_isready
+which psql
+service postgresql status 2> /dev/null
+pg_isready
+service postgresql start
+pg_isready 2>&1
+ls --color=auto -la /var/run/postgresql/ 2>&1
+pg_ctlcluster 12 main start 2>&1
+mkdir -p /var/run/postgresql
+pg_ctlcluster 12 main start 2>&1
+pg_isready
+su - postgres -c "psql -c 'SELECT 1'" 2>&1
+psql --username=postgres --dbname=postgres -c "SELECT 1" 2>&1
+ls --color=auto -la /usr/lib/postgresql/12/bin/ 2>&1
+id
+whoami
+builtin unset VSCODE_INJECTION
+[ -z "$VSCODE_SHELL_INTEGRATION" ]
+[ "${VSCODE_PREVENT_SHELL_HISTORY:-}" = "1" ]
+[ -n "${VSCODE_ENV_REPLACE:-}" ]
+[ -n "${VSCODE_ENV_PREPEND:-}" ]
+[ -n "${VSCODE_ENV_APPEND:-}" ]
+[ -z "${VSCODE_PYTHON_AUTOACTIVATE_GUARD:-}" ]
+export VSCODE_PYTHON_AUTOACTIVATE_GUARD=1
+[ -n "${VSCODE_PYTHON_BASH_ACTIVATE:-}" ]
+for var in "${!VSCODE_PYTHON_@}"
+case "$var" in
+__vsc_regex_environment="^CYGWIN*|MINGW*|MSYS*"
+[[ "$(uname -s)" =~ $__vsc_regex_environment ]]
+__vsc_is_windows=0
+__vsc_regex_histcontrol=".*(erasedups|ignoreboth|ignoredups|ignorespace).*"
+[[ "${HISTCONTROL:-}" =~ $__vsc_regex_histcontrol ]]
+__vsc_history_verify=1
+builtin unset __vsc_regex_environment
+builtin unset __vsc_regex_histcontrol
+__vsc_initialized=0
+__vsc_original_PS1="$PS1"
+__vsc_original_PS2="$PS2"
+__vsc_custom_PS1=""
+__vsc_custom_PS2=""
+__vsc_in_command_execution="1"
+__vsc_current_command=""
+__vsc_nonce="$VSCODE_NONCE"
+unset VSCODE_NONCE
+__vsc_stable="$VSCODE_STABLE"
+unset VSCODE_STABLE
+[ "$__vsc_stable" = "0" ]
+[ -n "$STARSHIP_SESSION_KEY" ]
+[ -n "$POSH_SESSION_ID" ]
+builtin printf '\e]633;P;HasRichCommandDetection=True\a'
+[[ -n "${bash_preexec_imported:-}" ]]
+__vsc_dbg_trap="$(__vsc_get_trap DEBUG)"
+[[ -z "$__vsc_dbg_trap" ]]
+[[ "$__vsc_dbg_trap" != '__vsc_preexec "$_"' && "$__vsc_dbg_trap" != '__vsc_preexec_all "$_"' ]]
+trap '__vsc_preexec_all "$_"' DEBUG
+__vsc_original_prompt_command=${PROMPT_COMMAND:-}
+cat /etc/postgresql/12/main/pg_hba.conf 2>&1
+sudo service postgresql start 2>&1
+pg_isready 2>&1
+ps aux
+ls --color=auto -la /var/run/postgresql/ 2>&1
+sleep 2
+sudo -u postgres psql -c "ALTER USER freecodecamp WITH CREATEDB;" 2>&1
+sudo -u postgres psql -c "SELECT 'CREATE USER freecodecamp WITH CREATEDB' WHERE NOT EXISTS (SELECT FROM pg_catalog.pg_roles WHERE rolname='freecodecamp')\gexec" 2>&1
+sudo -u postgres psql -c "\du freecodecamp" 2>&1
+psql --username=freecodecamp --dbname=postgres -c "SELECT 1" 2>&1
+sudo cat /etc/postgresql/12/main/pg_hba.conf 2>&1
+cd /workspace/project
+psql --username=freecodecamp --dbname=worldcup -c "SELECT COUNT(*) FROM teams;"
+psql --username=freecodecamp --dbname=worldcup -c "SELECT COUNT(*) FROM games;"
+which npm
+which node
+ls --color=auto /workspace/project/.freeCodeCamp/node_modules 2>&1
+ls --color=auto /workspace/project/.freeCodeCamp/test/node_modules 2>&1
+ls --color=auto /workspace/project/.freeCodeCamp/node_modules/pg 2>&1
+cat /workspace/project/.freeCodeCamp/package.json 2>&1
+cd /workspace/project/.freeCodeCamp/test
+cd /workspace/project
+sudo -u postgres psql -c "CREATE DATABASE worldcuptest OWNER freecodecamp;" 2>&1
+cd /workspace/project/.freeCodeCamp/test
+cd "/workspace/project"
+mv /workspace/project/scripts/insert_data.sh /workspace/project/insert_data.sh
+mv /workspace/project/scripts/queries.sh /workspace/project/queries.sh
+ls --color=auto -la /workspace/project/insert_data.sh /workspace/project/queries.sh
+cd /workspace/project/.freeCodeCamp/test
+cd /workspace/project/.freeCodeCamp
+cd "/workspace/project"
+cd "/workspace/project"
+cd "/workspace/project"
+cd /workspace/project
