@@ -1,2 +1,19 @@
 node_modules
 .DS_Store
+
+# Logs et fichiers temporaires PostgreSQL
+*.log
+pg.log
+queryResults.log
+
+# Fichiers de configuration locaux
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# Fichiers de sauvegarde
+*.bak
+*~

@@ -1,6 +1,6 @@
 #! /bin/bash
 
-chmod +x queries.sh insert_data.sh
+chmod +x scripts/queries.sh scripts/insert_data.sh
 
 PSQL="psql --username=postgres --dbname=postgres -t --no-align -c"
 
@@ -13,19 +13,19 @@ echo -e "\nDatabase created"
 sleep 2
 
 # creation des tables avec freecodecamp
-psql --username=freecodecamp --dbname=worldcup -f sql_script.sql
+psql --username=freecodecamp --dbname=worldcup -f sql/sql_script.sql
 echo -e "\nTables created"
 sleep 2
 
 # insertion des donnees
 echo -e "\nDebut de l'insertion des donnees"
 sleep 5
-./insert_data.sh
+./scripts/insert_data.sh
 echo -e "\ninsertion des donnees terminee"
 sleep 2
 
 # lancement requetes
 echo -e "lancement des requetes"
 sleep 5 
-./queries.sh
+./scripts/queries.sh
 
